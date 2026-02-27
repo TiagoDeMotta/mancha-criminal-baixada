@@ -1,0 +1,12 @@
+# Ignorar ambientes virtuais do Python
+.venv/
+venv/
+env/
+__pycache__/
+
+# Ignorar as planilhas brutas gigantescas (Boa prática de Engenharia de Dados)
+*.csv
+*.xlsx
+
+# Ignorar o banco de dados local (Opcional, mas recomendado)
+*.db
